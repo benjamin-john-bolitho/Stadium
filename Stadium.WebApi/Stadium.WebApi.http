@@ -1,0 +1,6 @@
+@Stadium.WebApi_HostAddress = http://localhost:5004
+
+GET {{Stadium.WebApi_HostAddress}}/crowddata/
+Accept: application/json
+
+###
